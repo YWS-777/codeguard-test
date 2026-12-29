@@ -1,1 +1,2 @@
 # codeguard-test
+yes codeguard
